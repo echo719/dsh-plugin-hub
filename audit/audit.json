@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-11-28T08:55:34Z",
+  "generated_at": "2026-11-29T08:48:45Z",
   "count": 39,
   "source": "daily-git-clone"
  },
@@ -13,7 +13,7 @@
     "maintenance": {
      "status": "y",
      "last_commit": "2026-10-24",
-     "days": 34
+     "days": 35
     },
     "bundle": {
      "status": "g",
@@ -42,7 +42,7 @@
     "maintenance": {
      "status": "r",
      "last_commit": "2026-08-16",
-     "days": 103
+     "days": 104
     },
     "bundle": {
      "status": "g",
@@ -71,7 +71,7 @@
     "maintenance": {
      "status": "g",
      "last_commit": "2026-11-26",
-     "days": 1
+     "days": 2
     },
     "bundle": {
      "status": "g",
@@ -100,7 +100,7 @@
     "maintenance": {
      "status": "r",
      "last_commit": "2026-08-31",
-     "days": 89
+     "days": 90
     },
     "bundle": {
      "status": "g",
@@ -129,7 +129,7 @@
     "maintenance": {
      "status": "y",
      "last_commit": "2026-11-03",
-     "days": 25
+     "days": 26
     },
     "bundle": {
      "status": "g",
@@ -158,7 +158,7 @@
     "maintenance": {
      "status": "r",
      "last_commit": "2026-09-01",
-     "days": 88
+     "days": 89
     },
     "bundle": {
      "status": "g",
@@ -187,7 +187,7 @@
     "maintenance": {
      "status": "r",
      "last_commit": "2026-08-23",
-     "days": 96
+     "days": 97
     },
     "bundle": {
      "status": "g",
@@ -216,7 +216,7 @@
     "maintenance": {
      "status": "r",
      "last_commit": "2026-08-20",
-     "days": 99
+     "days": 100
     },
     "bundle": {
      "status": "g",
@@ -245,7 +245,7 @@
     "maintenance": {
      "status": "g",
      "last_commit": "2026-11-27",
-     "days": 0
+     "days": 1
     },
     "bundle": {
      "status": "g",
@@ -276,7 +276,7 @@
     "maintenance": {
      "status": "g",
      "last_commit": "2026-11-26",
-     "days": 2
+     "days": 3
     },
     "bundle": {
      "status": "g",
@@ -307,7 +307,7 @@
     "maintenance": {
      "status": "g",
      "last_commit": "2026-11-23",
-     "days": 4
+     "days": 5
     },
     "bundle": {
      "status": "g",
@@ -336,7 +336,7 @@
     "maintenance": {
      "status": "r",
      "last_commit": "2026-09-06",
-     "days": 83
+     "days": 84
     },
     "bundle": {
      "status": "g",
@@ -365,7 +365,7 @@
     "maintenance": {
      "status": "r",
      "last_commit": "2026-09-29",
-     "days": 59
+     "days": 60
     },
     "bundle": {
      "status": "g",
@@ -394,7 +394,7 @@
     "maintenance": {
      "status": "r",
      "last_commit": "2026-10-11",
-     "days": 47
+     "days": 48
     },
     "bundle": {
      "status": "g",
@@ -423,7 +423,7 @@
     "maintenance": {
      "status": "r",
      "last_commit": "2026-08-29",
-     "days": 90
+     "days": 91
     },
     "bundle": {
      "status": "g",
@@ -452,7 +452,7 @@
     "maintenance": {
      "status": "r",
      "last_commit": "2026-08-13",
-     "days": 106
+     "days": 107
     },
     "bundle": {
      "status": "g",
@@ -481,7 +481,7 @@
     "maintenance": {
      "status": "r",
      "last_commit": "2026-08-17",
-     "days": 103
+     "days": 104
     },
     "bundle": {
      "status": "g",
@@ -510,7 +510,7 @@
     "maintenance": {
      "status": "g",
      "last_commit": "2026-11-26",
-     "days": 1
+     "days": 2
     },
     "bundle": {
      "status": "g",
@@ -539,7 +539,7 @@
     "maintenance": {
      "status": "r",
      "last_commit": "2026-09-12",
-     "days": 76
+     "days": 77
     },
     "bundle": {
      "status": "g",
@@ -568,7 +568,7 @@
     "maintenance": {
      "status": "r",
      "last_commit": "2026-10-07",
-     "days": 52
+     "days": 53
     },
     "bundle": {
      "status": "g",
@@ -597,7 +597,7 @@
     "maintenance": {
      "status": "r",
      "last_commit": "2026-08-13",
-     "days": 106
+     "days": 107
     },
     "bundle": {
      "status": "g",
@@ -626,7 +626,7 @@
     "maintenance": {
      "status": "g",
      "last_commit": "2026-11-18",
-     "days": 10
+     "days": 11
     },
     "bundle": {
      "status": "g",
@@ -655,7 +655,7 @@
     "maintenance": {
      "status": "r",
      "last_commit": "2026-09-10",
-     "days": 79
+     "days": 80
     },
     "bundle": {
      "status": "g",
@@ -684,7 +684,7 @@
     "maintenance": {
      "status": "r",
      "last_commit": "2026-08-21",
-     "days": 98
+     "days": 99
     },
     "bundle": {
      "status": "g",
@@ -713,7 +713,7 @@
     "maintenance": {
      "status": "r",
      "last_commit": "2026-09-10",
-     "days": 79
+     "days": 80
     },
     "bundle": {
      "status": "g",
@@ -742,7 +742,7 @@
     "maintenance": {
      "status": "r",
      "last_commit": "2026-09-10",
-     "days": 79
+     "days": 80
     },
     "bundle": {
      "status": "g",
@@ -771,7 +771,7 @@
     "maintenance": {
      "status": "r",
      "last_commit": "2026-08-13",
-     "days": 106
+     "days": 107
     },
     "bundle": {
      "status": "r",
@@ -800,7 +800,7 @@
     "maintenance": {
      "status": "r",
      "last_commit": "2026-08-18",
-     "days": 101
+     "days": 102
     },
     "bundle": {
      "status": "g",
@@ -829,7 +829,7 @@
     "maintenance": {
      "status": "r",
      "last_commit": "2026-08-13",
-     "days": 106
+     "days": 107
     },
     "bundle": {
      "status": "g",
@@ -858,7 +858,7 @@
     "maintenance": {
      "status": "y",
      "last_commit": "2026-10-26",
-     "days": 33
+     "days": 34
     },
     "bundle": {
      "status": "g",
@@ -894,7 +894,7 @@
     "maintenance": {
      "status": "r",
      "last_commit": "2026-08-15",
-     "days": 105
+     "days": 106
     },
     "bundle": {
      "status": "g",
@@ -923,7 +923,7 @@
     "maintenance": {
      "status": "y",
      "last_commit": "2026-11-07",
-     "days": 20
+     "days": 21
     },
     "bundle": {
      "status": "g",
@@ -952,7 +952,7 @@
     "maintenance": {
      "status": "r",
      "last_commit": "2026-08-14",
-     "days": 106
+     "days": 107
     },
     "bundle": {
      "status": "g",
@@ -981,7 +981,7 @@
     "maintenance": {
      "status": "r",
      "last_commit": "2026-08-13",
-     "days": 107
+     "days": 108
     },
     "bundle": {
      "status": "r",
@@ -1009,8 +1009,8 @@
    "checks": {
     "maintenance": {
      "status": "g",
-     "last_commit": "2026-11-21",
-     "days": 6
+     "last_commit": "2026-11-29",
+     "days": 0
     },
     "bundle": {
      "status": "g",
@@ -1031,7 +1031,7 @@
     }
    },
    "desc": "DeepSeek Harness-native integration for agent-vision-toolkit: image Q&A, OCR, grounding, UI restoration, pixel diff, Artifacts, and Web UI.",
-   "version": "0.1.53",
+   "version": "0.1.54",
    "verdict": "watch_pending"
   },
   {
@@ -1042,7 +1042,7 @@
     "maintenance": {
      "status": "r",
      "last_commit": "2026-08-29",
-     "days": 90
+     "days": 91
     },
     "bundle": {
      "status": "g",
@@ -1071,7 +1071,7 @@
     "maintenance": {
      "status": "r",
      "last_commit": "2026-08-09",
-     "days": 110
+     "days": 111
     },
     "bundle": {
      "status": "g",
@@ -1100,7 +1100,7 @@
     "maintenance": {
      "status": "r",
      "last_commit": "2026-08-22",
-     "days": 98
+     "days": 99
     },
     "bundle": {
      "status": "g",
@@ -1129,7 +1129,7 @@
     "maintenance": {
      "status": "r",
      "last_commit": "2026-08-11",
-     "days": 109
+     "days": 110
     },
     "bundle": {
      "status": "g",
