@@ -8,180 +8,180 @@
 "h": "92f3a0785d238ad2"
 },
 "/index.html": {
-"d": "2026-12-09",
-"h": "573b37f1ee3633a8"
+"d": "2026-12-10",
+"h": "055ebb870eb139ba"
 },
 "/opc.html": {
 "d": "2026-11-27",
 "h": "85679a37cefa1b3d"
 },
 "/plugins/billion-context-dsh.html": {
-"d": "2026-12-09",
-"h": "6072da0d262ecd1a"
+"d": "2026-12-10",
+"h": "afb7cfafc168c4e0"
 },
 "/plugins/deepseek-harness-tui.html": {
-"d": "2026-12-09",
-"h": "d17d4e9269b4a204"
+"d": "2026-12-10",
+"h": "36a11b7aa8765813"
 },
 "/plugins/dsh-advisor.html": {
-"d": "2026-12-09",
-"h": "12d0ac746303c615"
+"d": "2026-12-10",
+"h": "86c3de76154e2485"
 },
 "/plugins/dsh-agent-rp.html": {
-"d": "2026-12-09",
-"h": "356448aabbfad91b"
+"d": "2026-12-10",
+"h": "c1ffee24b60ea8f4"
 },
 "/plugins/dsh-annotation.html": {
-"d": "2026-12-09",
-"h": "9d1bce30c84bb699"
+"d": "2026-12-10",
+"h": "bbfd16de672e7ce7"
 },
 "/plugins/dsh-at-file.html": {
-"d": "2026-12-09",
-"h": "058b4f0f774282a0"
+"d": "2026-12-10",
+"h": "201b6a47a737c27a"
 },
 "/plugins/dsh-auto-blame.html": {
-"d": "2026-12-09",
-"h": "3d8950335b21bb23"
+"d": "2026-12-10",
+"h": "c4653be6be275ea9"
 },
 "/plugins/dsh-balance-meter.html": {
-"d": "2026-12-09",
-"h": "4339ef734a81107d"
+"d": "2026-12-10",
+"h": "fa1c8ba6eb02e076"
 },
 "/plugins/dsh-better-sidebar.html": {
-"d": "2026-12-09",
-"h": "d2eafaa35feea96b"
+"d": "2026-12-10",
+"h": "c0d5ec2d16e95e90"
 },
 "/plugins/dsh-cc-tui.html": {
-"d": "2026-12-09",
-"h": "abefd9b7bfe00cd4"
+"d": "2026-12-10",
+"h": "1f56c34274c39f6e"
 },
 "/plugins/dsh-chat-import.html": {
-"d": "2026-12-09",
-"h": "fc2fdd3a7b22b4da"
+"d": "2026-12-10",
+"h": "8fee81d3509680a1"
 },
 "/plugins/dsh-context-doctor.html": {
-"d": "2026-12-09",
-"h": "63782d6cbe3ce972"
+"d": "2026-12-10",
+"h": "dbcc6bcda3e97088"
 },
 "/plugins/dsh-data-agent.html": {
-"d": "2026-12-09",
-"h": "e469790752a02d0a"
+"d": "2026-12-10",
+"h": "3abd791e103cd70b"
 },
 "/plugins/dsh-deepcel.html": {
-"d": "2026-12-09",
-"h": "54fb24e83c3c1834"
+"d": "2026-12-10",
+"h": "2e97994516dc21ee"
 },
 "/plugins/dsh-doctor.html": {
-"d": "2026-12-09",
-"h": "459d3d4758a3d9b4"
+"d": "2026-12-10",
+"h": "a1f9da5baa1340a1"
 },
 "/plugins/dsh-git-identity.html": {
-"d": "2026-12-09",
-"h": "47f4aa0d5bedda8c"
+"d": "2026-12-10",
+"h": "c1ab0cf194e5e3b3"
 },
 "/plugins/dsh-inspect.html": {
-"d": "2026-12-09",
-"h": "9e16b1f940620792"
+"d": "2026-12-10",
+"h": "2f33d89877dc2cad"
 },
 "/plugins/dsh-llm-fallbacks.html": {
-"d": "2026-12-09",
-"h": "69c1eb44f9c8a5d0"
+"d": "2026-12-10",
+"h": "772f342be6ae84d7"
 },
 "/plugins/dsh-milestone.html": {
-"d": "2026-12-09",
-"h": "c20f3aaf3b26da3d"
+"d": "2026-12-10",
+"h": "7d43ba767c7806fa"
 },
 "/plugins/dsh-office.html": {
-"d": "2026-12-09",
-"h": "11dd1e19b5e12d7c"
+"d": "2026-12-10",
+"h": "4d512236cc22d297"
 },
 "/plugins/dsh-payload-capture.html": {
-"d": "2026-12-09",
-"h": "97137b43ca806075"
+"d": "2026-12-10",
+"h": "ded1f0958e11043e"
 },
 "/plugins/dsh-pi-tui.html": {
-"d": "2026-12-09",
-"h": "8366b685775fa71d"
+"d": "2026-12-10",
+"h": "3593ad7d2c5ad42f"
 },
 "/plugins/dsh-plugin-check.html": {
-"d": "2026-12-09",
-"h": "82c87b790e10cfc2"
+"d": "2026-12-10",
+"h": "8f24cd56d22142a3"
 },
 "/plugins/dsh-review-loop.html": {
-"d": "2026-12-09",
-"h": "91695723cbd0ccd1"
+"d": "2026-12-10",
+"h": "061d5defadeb98a1"
 },
 "/plugins/dsh-security-audit.html": {
-"d": "2026-12-09",
-"h": "01fbf915c9a716c2"
+"d": "2026-12-10",
+"h": "7df3e6c32729549f"
 },
 "/plugins/dsh-session-health.html": {
-"d": "2026-12-09",
-"h": "f31c7d3a368f1595"
+"d": "2026-12-10",
+"h": "c2ca4b718da20e81"
 },
 "/plugins/dsh-session-search.html": {
-"d": "2026-12-09",
-"h": "6ddf6ffa3c0730de"
+"d": "2026-12-10",
+"h": "69678fbb1b494beb"
 },
 "/plugins/dsh-skin.html": {
-"d": "2026-12-09",
-"h": "ae97ecfc823053ff"
+"d": "2026-12-10",
+"h": "00b751a5655f00c0"
 },
 "/plugins/dsh-skins.html": {
-"d": "2026-12-09",
-"h": "c4203e1ecd81a06a"
+"d": "2026-12-10",
+"h": "197382c7cf739002"
 },
 "/plugins/dsh-slice-agent-loop.html": {
-"d": "2026-12-09",
-"h": "65581d03046c9d6a"
+"d": "2026-12-10",
+"h": "075800c78ab68839"
 },
 "/plugins/dsh-tool-git.html": {
-"d": "2026-12-09",
-"h": "0229f48e16c7abe3"
+"d": "2026-12-10",
+"h": "7f66aa1797ec249a"
 },
 "/plugins/dsh-tps.html": {
-"d": "2026-12-09",
-"h": "81b7e646dc03e943"
+"d": "2026-12-10",
+"h": "63c114ee7b521306"
 },
 "/plugins/dsh-turn-index.html": {
-"d": "2026-12-09",
-"h": "379adc40924076c8"
+"d": "2026-12-10",
+"h": "3830469c4212775e"
 },
 "/plugins/dsh-vision-toolkit.html": {
-"d": "2026-12-09",
-"h": "9d01abe073bfc91b"
+"d": "2026-12-10",
+"h": "537c79b612391aaa"
 },
 "/plugins/dsh-vision.html": {
-"d": "2026-12-09",
-"h": "cc5198a9fbd49af1"
+"d": "2026-12-10",
+"h": "653d5be0f12b4710"
 },
 "/plugins/dshp.html": {
-"d": "2026-12-09",
-"h": "d286ba1e44bda860"
+"d": "2026-12-10",
+"h": "7d1d23b4fb728aea"
 },
 "/plugins/index.html": {
-"d": "2026-12-09",
-"h": "70ae04456b647f86"
+"d": "2026-12-10",
+"h": "2948b69ef98cf367"
 },
 "/plugins/sandbox-micro.html": {
-"d": "2026-12-09",
-"h": "9c6bd3b38f727569"
+"d": "2026-12-10",
+"h": "cc8b67c2cd41fb6a"
 },
 "/plugins/sandbox-mxc.html": {
-"d": "2026-12-09",
-"h": "5c298c8d118c5b10"
+"d": "2026-12-10",
+"h": "60144916df1054a9"
 },
 "/plugins/sandbox-nono.html": {
-"d": "2026-12-09",
-"h": "35a43b6e27dfc1d2"
+"d": "2026-12-10",
+"h": "2f223efdf37a85fc"
 },
 "/scenarios.html": {
 "d": "2026-11-09",
 "h": "70dd5f2f82f53e6b"
 },
 "/scenarios/01-migration.html": {
-"d": "2026-12-09",
-"h": "eca3e3330b1a3166"
+"d": "2026-12-10",
+"h": "371001d8d67ea8f2"
 },
 "/zh/about-audit.html": {
 "d": "2026-08-25",
@@ -192,179 +192,179 @@
 "h": "a03b7bb91898d051"
 },
 "/zh/index.html": {
-"d": "2026-12-09",
-"h": "f491dfa201cc2a9f"
+"d": "2026-12-10",
+"h": "b621b8dbe41c61ad"
 },
 "/zh/opc.html": {
 "d": "2026-11-27",
 "h": "a78fd6df13b5afe5"
 },
 "/zh/plugins/billion-context-dsh.html": {
-"d": "2026-12-09",
-"h": "f5c1247f3817ac3c"
+"d": "2026-12-10",
+"h": "96ed6238cb270cee"
 },
 "/zh/plugins/deepseek-harness-tui.html": {
-"d": "2026-12-09",
-"h": "b3139fcbe12a3d7d"
+"d": "2026-12-10",
+"h": "28e6633f7988eee2"
 },
 "/zh/plugins/dsh-advisor.html": {
-"d": "2026-12-09",
-"h": "dfb629a89684b57f"
+"d": "2026-12-10",
+"h": "4391a952427eb5d9"
 },
 "/zh/plugins/dsh-agent-rp.html": {
-"d": "2026-12-09",
-"h": "ded65abaa11f7445"
+"d": "2026-12-10",
+"h": "26bc142be616c5ba"
 },
 "/zh/plugins/dsh-annotation.html": {
-"d": "2026-12-09",
-"h": "57b39ce1d62a84fa"
+"d": "2026-12-10",
+"h": "27b2da29d499d377"
 },
 "/zh/plugins/dsh-at-file.html": {
-"d": "2026-12-09",
-"h": "9c5f3179250b7695"
+"d": "2026-12-10",
+"h": "ff07bed5eb82da44"
 },
 "/zh/plugins/dsh-auto-blame.html": {
-"d": "2026-12-09",
-"h": "d20d50f205629e68"
+"d": "2026-12-10",
+"h": "d39f852e56adf4d3"
 },
 "/zh/plugins/dsh-balance-meter.html": {
-"d": "2026-12-09",
-"h": "50dcf17f9e080ede"
+"d": "2026-12-10",
+"h": "bc11b17eca6c502c"
 },
 "/zh/plugins/dsh-better-sidebar.html": {
-"d": "2026-12-09",
-"h": "2bb91d9704ccbc28"
+"d": "2026-12-10",
+"h": "455b7db0478a7739"
 },
 "/zh/plugins/dsh-cc-tui.html": {
-"d": "2026-12-09",
-"h": "43343beece4f8b91"
+"d": "2026-12-10",
+"h": "4fcbf61ecd86f63a"
 },
 "/zh/plugins/dsh-chat-import.html": {
-"d": "2026-12-09",
-"h": "3cc13a68f992a119"
+"d": "2026-12-10",
+"h": "f2351b62cb158654"
 },
 "/zh/plugins/dsh-context-doctor.html": {
-"d": "2026-12-09",
-"h": "bf9ba8e32252fa80"
+"d": "2026-12-10",
+"h": "e10211c830010ac2"
 },
 "/zh/plugins/dsh-data-agent.html": {
-"d": "2026-12-09",
-"h": "0025fdcef3252f02"
+"d": "2026-12-10",
+"h": "fca8c0aba4badfeb"
 },
 "/zh/plugins/dsh-deepcel.html": {
-"d": "2026-12-09",
-"h": "b99854be49485ffb"
+"d": "2026-12-10",
+"h": "535e0dfe9bdd6bfe"
 },
 "/zh/plugins/dsh-doctor.html": {
-"d": "2026-12-09",
-"h": "17843a64ee9324bf"
+"d": "2026-12-10",
+"h": "51af3a9f5b43ccd8"
 },
 "/zh/plugins/dsh-git-identity.html": {
-"d": "2026-12-09",
-"h": "973e36a036dddc05"
+"d": "2026-12-10",
+"h": "8709fff95ec115ed"
 },
 "/zh/plugins/dsh-inspect.html": {
-"d": "2026-12-09",
-"h": "aabcf6cad8d09d23"
+"d": "2026-12-10",
+"h": "c118a16dfb2d924f"
 },
 "/zh/plugins/dsh-llm-fallbacks.html": {
-"d": "2026-12-09",
-"h": "891580b7676a72ae"
+"d": "2026-12-10",
+"h": "a1d8905267ef2f0d"
 },
 "/zh/plugins/dsh-milestone.html": {
-"d": "2026-12-09",
-"h": "56e41e47a03b5324"
+"d": "2026-12-10",
+"h": "35aa8a9a4ff9a1a2"
 },
 "/zh/plugins/dsh-office.html": {
-"d": "2026-12-09",
-"h": "9af667143b051cc8"
+"d": "2026-12-10",
+"h": "b877e94ee77f1dc6"
 },
 "/zh/plugins/dsh-payload-capture.html": {
-"d": "2026-12-09",
-"h": "3be47f593e6c9a4e"
+"d": "2026-12-10",
+"h": "61ee5d93897f99a5"
 },
 "/zh/plugins/dsh-pi-tui.html": {
-"d": "2026-12-09",
-"h": "3d25906ac7a38290"
+"d": "2026-12-10",
+"h": "1c67d6011e979a48"
 },
 "/zh/plugins/dsh-plugin-check.html": {
-"d": "2026-12-09",
-"h": "8d9ff87a625d0b41"
+"d": "2026-12-10",
+"h": "9634067f4bedc593"
 },
 "/zh/plugins/dsh-review-loop.html": {
-"d": "2026-12-09",
-"h": "053423ad11730ff5"
+"d": "2026-12-10",
+"h": "849396376762ff8c"
 },
 "/zh/plugins/dsh-security-audit.html": {
-"d": "2026-12-09",
-"h": "df68efae2777b1a5"
+"d": "2026-12-10",
+"h": "9b77fc8866e86b3e"
 },
 "/zh/plugins/dsh-session-health.html": {
-"d": "2026-12-09",
-"h": "ae7299ee20fadfe9"
+"d": "2026-12-10",
+"h": "a7f25af5f660873d"
 },
 "/zh/plugins/dsh-session-search.html": {
-"d": "2026-12-09",
-"h": "8a3974bb367cd6e2"
+"d": "2026-12-10",
+"h": "51e21e50a097170e"
 },
 "/zh/plugins/dsh-skin.html": {
-"d": "2026-12-09",
-"h": "0cc5aaef180bc00e"
+"d": "2026-12-10",
+"h": "43c1051cdd4252e7"
 },
 "/zh/plugins/dsh-skins.html": {
-"d": "2026-12-09",
-"h": "9a66cb35258aaa91"
+"d": "2026-12-10",
+"h": "9972bb60132454c9"
 },
 "/zh/plugins/dsh-slice-agent-loop.html": {
-"d": "2026-12-09",
-"h": "1d06c1a2c11692a4"
+"d": "2026-12-10",
+"h": "586a6be04cc24f09"
 },
 "/zh/plugins/dsh-tool-git.html": {
-"d": "2026-12-09",
-"h": "646df0210b136460"
+"d": "2026-12-10",
+"h": "d88caf7d98f329a2"
 },
 "/zh/plugins/dsh-tps.html": {
-"d": "2026-12-09",
-"h": "34e1f7ee526fdfd4"
+"d": "2026-12-10",
+"h": "84fe16ae377610bf"
 },
 "/zh/plugins/dsh-turn-index.html": {
-"d": "2026-12-09",
-"h": "88508d896911b76e"
+"d": "2026-12-10",
+"h": "4d452dffbb1ad912"
 },
 "/zh/plugins/dsh-vision-toolkit.html": {
-"d": "2026-12-09",
-"h": "11b890c643c412ed"
+"d": "2026-12-10",
+"h": "fb4239bb1fb961ad"
 },
 "/zh/plugins/dsh-vision.html": {
-"d": "2026-12-09",
-"h": "9f900b0a7303c3d6"
+"d": "2026-12-10",
+"h": "c59979dd4732caf0"
 },
 "/zh/plugins/dshp.html": {
-"d": "2026-12-09",
-"h": "01aaabd3dd27f175"
+"d": "2026-12-10",
+"h": "d9ba42ac56ecd68b"
 },
 "/zh/plugins/index.html": {
-"d": "2026-12-09",
-"h": "502e7c4b8221b52b"
+"d": "2026-12-10",
+"h": "6d5409042606f963"
 },
 "/zh/plugins/sandbox-micro.html": {
-"d": "2026-12-09",
-"h": "3cb0600a9cf4d527"
+"d": "2026-12-10",
+"h": "70abdf1adc2c410a"
 },
 "/zh/plugins/sandbox-mxc.html": {
-"d": "2026-12-09",
-"h": "cbe3a527f4f04e95"
+"d": "2026-12-10",
+"h": "3da17b1943d9a7f8"
 },
 "/zh/plugins/sandbox-nono.html": {
-"d": "2026-12-09",
-"h": "2870434a0ea73821"
+"d": "2026-12-10",
+"h": "03d58462712b7789"
 },
 "/zh/scenarios.html": {
 "d": "2026-11-09",
 "h": "4c2887478dbad5e6"
 },
 "/zh/scenarios/01-migration.html": {
-"d": "2026-12-09",
-"h": "dd22b66cda3d87d5"
+"d": "2026-12-10",
+"h": "0174d1dd75802b6f"
 }
 }
