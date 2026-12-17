@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-16T12:26:46Z",
+  "generated_at": "2026-12-17T07:19:50Z",
   "count": 39,
   "source": "daily-git-clone"
  },
@@ -13,7 +13,7 @@
     "maintenance": {
      "status": "r",
      "last_commit": "2026-10-24",
-     "days": 52
+     "days": 53
     },
     "bundle": {
      "status": "g",
@@ -42,7 +42,7 @@
     "maintenance": {
      "status": "r",
      "last_commit": "2026-08-16",
-     "days": 121
+     "days": 122
     },
     "bundle": {
      "status": "g",
@@ -70,8 +70,8 @@
    "checks": {
     "maintenance": {
      "status": "g",
-     "last_commit": "2026-12-14",
-     "days": 1
+     "last_commit": "2026-12-17",
+     "days": 0
     },
     "bundle": {
      "status": "g",
@@ -89,7 +89,7 @@
     }
    },
    "desc": "dsh plugin bundle porting the omp advisor subsystem: a per-session reviewer model that observes the primary transcript and injects severity-ranked advice (nit/concern/blocker).",
-   "version": "0.8.1",
+   "version": "0.8.2",
    "verdict": "watch_pending"
   },
   {
@@ -100,7 +100,7 @@
     "maintenance": {
      "status": "r",
      "last_commit": "2026-08-31",
-     "days": 107
+     "days": 108
     },
     "bundle": {
      "status": "g",
@@ -129,7 +129,7 @@
     "maintenance": {
      "status": "y",
      "last_commit": "2026-11-03",
-     "days": 43
+     "days": 44
     },
     "bundle": {
      "status": "g",
@@ -158,7 +158,7 @@
     "maintenance": {
      "status": "r",
      "last_commit": "2026-09-01",
-     "days": 106
+     "days": 107
     },
     "bundle": {
      "status": "g",
@@ -276,7 +276,7 @@
     "maintenance": {
      "status": "g",
      "last_commit": "2026-12-15",
-     "days": 1
+     "days": 2
     },
     "bundle": {
      "status": "g",
@@ -307,7 +307,7 @@
     "maintenance": {
      "status": "g",
      "last_commit": "2026-12-09",
-     "days": 6
+     "days": 7
     },
     "bundle": {
      "status": "g",
@@ -336,7 +336,7 @@
     "maintenance": {
      "status": "r",
      "last_commit": "2026-09-06",
-     "days": 101
+     "days": 102
     },
     "bundle": {
      "status": "g",
@@ -452,7 +452,7 @@
     "maintenance": {
      "status": "r",
      "last_commit": "2026-08-13",
-     "days": 124
+     "days": 125
     },
     "bundle": {
      "status": "g",
@@ -481,7 +481,7 @@
     "maintenance": {
      "status": "r",
      "last_commit": "2026-08-17",
-     "days": 121
+     "days": 122
     },
     "bundle": {
      "status": "g",
@@ -509,8 +509,8 @@
    "checks": {
     "maintenance": {
      "status": "g",
-     "last_commit": "2026-12-14",
-     "days": 1
+     "last_commit": "2026-12-17",
+     "days": 0
     },
     "bundle": {
      "status": "g",
@@ -528,7 +528,7 @@
     }
    },
    "desc": "Automatic provider/model fallback chains for DeepSeek Harness agents when LLM requests keep failing (retry exhausted, auth, quota, rate limit)",
-   "version": "0.9.1",
+   "version": "0.9.2",
    "verdict": "watch_pending"
   },
   {
@@ -539,7 +539,7 @@
     "maintenance": {
      "status": "r",
      "last_commit": "2026-09-12",
-     "days": 94
+     "days": 95
     },
     "bundle": {
      "status": "g",
@@ -597,7 +597,7 @@
     "maintenance": {
      "status": "r",
      "last_commit": "2026-08-13",
-     "days": 124
+     "days": 125
     },
     "bundle": {
      "status": "g",
@@ -626,7 +626,7 @@
     "maintenance": {
      "status": "y",
      "last_commit": "2026-11-18",
-     "days": 28
+     "days": 29
     },
     "bundle": {
      "status": "g",
@@ -655,7 +655,7 @@
     "maintenance": {
      "status": "r",
      "last_commit": "2026-09-10",
-     "days": 97
+     "days": 98
     },
     "bundle": {
      "status": "g",
@@ -713,7 +713,7 @@
     "maintenance": {
      "status": "r",
      "last_commit": "2026-09-10",
-     "days": 97
+     "days": 98
     },
     "bundle": {
      "status": "g",
@@ -742,7 +742,7 @@
     "maintenance": {
      "status": "r",
      "last_commit": "2026-09-10",
-     "days": 97
+     "days": 98
     },
     "bundle": {
      "status": "g",
@@ -771,7 +771,7 @@
     "maintenance": {
      "status": "r",
      "last_commit": "2026-08-13",
-     "days": 124
+     "days": 125
     },
     "bundle": {
      "status": "r",
@@ -829,7 +829,7 @@
     "maintenance": {
      "status": "r",
      "last_commit": "2026-08-13",
-     "days": 124
+     "days": 125
     },
     "bundle": {
      "status": "g",
@@ -894,7 +894,7 @@
     "maintenance": {
      "status": "r",
      "last_commit": "2026-08-15",
-     "days": 123
+     "days": 124
     },
     "bundle": {
      "status": "g",
@@ -923,7 +923,7 @@
     "maintenance": {
      "status": "g",
      "last_commit": "2026-12-14",
-     "days": 1
+     "days": 2
     },
     "bundle": {
      "status": "g",
@@ -952,7 +952,7 @@
     "maintenance": {
      "status": "r",
      "last_commit": "2026-08-14",
-     "days": 124
+     "days": 125
     },
     "bundle": {
      "status": "g",
@@ -981,7 +981,7 @@
     "maintenance": {
      "status": "r",
      "last_commit": "2026-08-13",
-     "days": 125
+     "days": 126
     },
     "bundle": {
      "status": "r",
@@ -1009,7 +1009,7 @@
    "checks": {
     "maintenance": {
      "status": "g",
-     "last_commit": "2026-12-15",
+     "last_commit": "2026-12-17",
      "days": 0
     },
     "bundle": {
@@ -1100,7 +1100,7 @@
     "maintenance": {
      "status": "r",
      "last_commit": "2026-08-22",
-     "days": 116
+     "days": 117
     },
     "bundle": {
      "status": "g",
@@ -1129,7 +1129,7 @@
     "maintenance": {
      "status": "r",
      "last_commit": "2026-08-11",
-     "days": 127
+     "days": 128
     },
     "bundle": {
      "status": "g",
